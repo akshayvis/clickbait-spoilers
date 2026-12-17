@@ -1,4 +1,4 @@
-# Clickbait_Spoiling_NLP_Team_Hustlers
+# Clickbait_Spoilers
  
 The dataset necessary for all the notebooks are present inside the dataset folder. Please download the train.jsonl and validation.jsonl files and add it to runtime of the notebook.
 
